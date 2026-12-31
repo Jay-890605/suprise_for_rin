@@ -691,3 +691,33 @@ body {
         font-size: 1.05rem;
     }
 }
+
+/* Mobile fullscreen letter fix */
+#envelope.open.fullscreen-letter .letter,
+.envelope-container.open.fullscreen-letter .letter {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+
+    width: 92vw !important;
+    max-width: 680px !important;
+    max-height: 82vh !important;
+
+    box-sizing: border-box;
+    overflow-y: auto;
+    padding: 30px 24px !important;
+
+    z-index: 9999;
+    border-radius: 16px;
+}
+
+#envelope.open.fullscreen-letter .envelope,
+.envelope-container.open.fullscreen-letter .envelope {
+    opacity: 0;
+}
+
+#envelope.open.fullscreen-letter .click-instruction,
+.envelope-container.open.fullscreen-letter .click-instruction {
+    display: none;
+}
